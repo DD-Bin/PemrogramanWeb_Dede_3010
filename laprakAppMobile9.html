@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan Praktikum App Mobile 9</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+        body { background-color:#121212; color:#e0e0e0; font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif; }
+        .glass-bg { background:rgba(255,255,255,.05); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid rgba(255,255,255,.1); }
+        .container-portofolio { margin-top:100px; }
+        .portfolio-card { background:rgba(255,255,255,.03)!important; backdrop-filter:blur(10px); border:1px solid rgba(255,255,255,.08)!important; border-radius:15px!important; padding:30px; margin-bottom:30px; }
+        .text-accent { color:#B2C9AB; }
+        .img-screenshot { border:1px solid rgba(255,255,255,.2); border-radius:8px; box-shadow:0 4px 15px rgba(0,0,0,.3); margin-top:10px; width:75%!important; max-width:680px; height:auto; }
+        .step-container { margin-bottom:40px; padding-bottom:20px; border-bottom:1px dashed rgba(255,255,255,.1); }
+        .step-container:last-child { border-bottom:none; margin-bottom:0; padding-bottom:0; }
+        .table-custom { color:#fff; border-color:rgba(255,255,255,.1); }
+        .table-custom thead th { background-color:rgba(178,201,171,.1); color:#B2C9AB; border-bottom:2px solid rgba(178,201,171,.3); }
+        .table-custom tbody td { background-color:transparent; border-color:rgba(255,255,255,.1); color:#fff; }
+        .analysis-box { background-color:rgba(0,0,0,.2); border-left:4px solid #B2C9AB; padding:20px; border-radius:0 8px 8px 0; margin-bottom:20px; }
+        .analysis-question { font-size:1.1rem; color:#B2C9AB; margin-bottom:12px; font-weight:600; }
+        .analysis-answer { color:#e0e0e0; font-size:.95rem; line-height:1.7; opacity:.9; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg fixed-top navbar-dark glass-bg">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#" style="color:#B2C9AB;">DD</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="portofolio.html">Portofolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="portofolio-section py-5 container-portofolio">
+        <div class="container">
+            <div class="mb-4 text-center">
+                <h1 class="text-light fw-semibold">Praktikum App Mobile 9</h1>
+                <p class="text-accent">Local Storage, SharedPreferences, SQLite, dan Testing</p>
+            </div>
+            <div class="d-flex justify-content-center flex-wrap gap-3 mb-5">
+                <a href="https://github.com/DD-Bin/2411533010_KelasB_AppMob_ResepKu/tree/praktikum-9" target="_blank" class="btn btn-outline-light"><i class="bi bi-github me-2"></i>Repositori GitHub</a>
+            </div>
+
+            <div class="portfolio-card">
+                <h4 class="text-accent fw-bold mb-4"><i class="bi bi-list-check"></i> Langkah Praktikum</h4>
+                <div class="row justify-content-center">
+                    <div class="col-lg-8 step-container text-center"><h6 class="fw-bold text-light text-start">Checkpoint 1</h6><p class="text-light opacity-75 small text-start">Mode gelap dan tampilan grid disimpan dengan SharedPreferencesAsync agar tersedia setelah aplikasi dibuka kembali.</p><img src="gambar/praktikum App Mobile 9/Checkpoint1.jpg" class="img-fluid img-screenshot" alt="Checkpoint 1"></div>
+                    <div class="col-lg-8 step-container text-center"><h6 class="fw-bold text-light text-start">Checkpoint 1b</h6><p class="text-light opacity-75 small text-start">Pengujian pembaruan pengaturan memastikan nilai terbaru langsung memengaruhi tema dan tampilan.</p><img src="gambar/praktikum App Mobile 9/Checkpoint1b.jpg" class="img-fluid img-screenshot" alt="Checkpoint 1b"></div>
+                    <div class="col-lg-8 step-container text-center"><h6 class="fw-bold text-light text-start">Checkpoint 2</h6><p class="text-light opacity-75 small text-start">Data favorit disimpan ke SQLite beserta detail resep yang dapat dibaca saat offline.</p><img src="gambar/praktikum App Mobile 9/Checkpoint2.jpg" class="img-fluid img-screenshot" alt="Checkpoint 2"></div>
+                    <div class="col-lg-8 step-container text-center"><h6 class="fw-bold text-light text-start">Checkpoint 2b</h6><p class="text-light opacity-75 small text-start">Catatan favorit dan hasil perubahan data diperbarui lalu dipastikan tetap tersimpan.</p><img src="gambar/praktikum App Mobile 9/Checkpoint2b.jpg" class="img-fluid img-screenshot" alt="Checkpoint 2b"></div>
+                    <div class="col-lg-8 step-container text-center"><h6 class="fw-bold text-light text-start">Checkpoint 3</h6><p class="text-light opacity-75 small text-start">FavoriteProvider menggunakan kontrak FavoriteStore untuk memisahkan logika aplikasi dari SQLite.</p><img src="gambar/praktikum App Mobile 9/Checkpoint3.jpg" class="img-fluid img-screenshot" alt="Checkpoint 3"></div>
+                    <div class="col-lg-8 step-container text-center border-0"><h6 class="fw-bold text-light text-start">Checkpoint 3b</h6><p class="text-light opacity-75 small text-start">Hasil pengujian sinkronisasi favorit dan penghapusan data pada interface aplikasi.</p><img src="gambar/praktikum App Mobile 9/Checkpoint3b.jpg" class="img-fluid img-screenshot" alt="Checkpoint 3b"></div>
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <h4 class="text-accent fw-bold mb-4"><i class="bi bi-terminal"></i> Output flutter test</h4>
+                <div class="row justify-content-center">
+                    <div class="col-lg-10 step-container text-center border-0">
+                        <p class="text-light opacity-75 small text-start">Output flutter test membuktikan skenario widget berhasil dijalankan menggunakan penyimpanan tiruan di memori.</p>
+                        <img src="gambar/praktikum App Mobile 9/D4.png" class="img-fluid img-screenshot" alt="Output flutter test">
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <h4 class="text-accent fw-bold mb-4"><i class="bi bi-table"></i> Menguji Aplikasi</h4>
+                <div class="table-responsive">
+                    <table class="table table-custom table-bordered mb-0">
+                        <thead><tr><th class="text-center" width="5%">No</th><th width="32%">Skenario</th><th width="48%">Hasil yang Diharapkan</th><th class="text-center" width="15%">Sesuai?</th></tr></thead>
+                        <tbody>
+                            <tr><td class="text-center">1</td><td>Aktifkan mode gelap, tutup dan buka aplikasi</td><td>Aplikasi langsung tampil gelap, tanpa berkedip terang</td><td class="text-center fw-bold">Sesuai</td></tr>
+                            <tr><td class="text-center">2</td><td>Tekan tombol grid di AppBar, tutup dan buka aplikasi</td><td>Tampilan grid tetap aktif</td><td class="text-center fw-bold">Sesuai</td></tr>
+                            <tr><td class="text-center">3</td><td>Tandai dua resep, tutup dan buka aplikasi</td><td>Ikon hati dan badge tetap</td><td class="text-center fw-bold">Sesuai</td></tr>
+                            <tr><td class="text-center">4</td><td>Tulis catatan pada satu favorit, tutup dan buka aplikasi</td><td>Catatan tetap ada</td><td class="text-center fw-bold">Sesuai</td></tr>
+                            <tr><td class="text-center">5</td><td>Buka detail resep dari halaman Favorit</td><td>Bahan dan langkah memasak tampil lengkap</td><td class="text-center fw-bold">Sesuai</td></tr>
+                            <tr><td class="text-center">6</td><td>Hapus favorit dari halaman Detail</td><td>Favorit hilang juga dari halaman Favorit dan badge berkurang</td><td class="text-center fw-bold">Sesuai</td></tr>
+                            <tr><td class="text-center">7</td><td>Mode pesawat, lalu buka halaman Favorit</td><td>Favorit tetap tampil karena data lokal, tidak membutuhkan internet</td><td class="text-center fw-bold">Sesuai</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <h4 class="text-accent fw-bold mb-4"><i class="bi bi-chat-right-text"></i> Pertanyaan Analisis</h4>
+                <div class="analysis-box"><div class="analysis-question">1. Perbedaan penggunaan SharedPreferencesAsync dan SQLite</div><div class="analysis-answer">SharedPreferencesAsync menyimpan pengaturan berupa pasangan key-value sederhana seperti mode gelap dan tampilan grid. SQLite (sqflite) menyimpan data favorit yang kompleks dan terstruktur dalam baris serta kolom, termasuk ID, nama, data JSON, catatan pribadi, dan waktu simpan. SQLite juga mendukung pengurutan, pembaruan, dan penghapusan per item secara efisien.</div></div>
+                <div class="analysis-box"><div class="analysis-question">2. Urutan pemanggilan notifyListeners() sebelum await setBool()</div><div class="analysis-answer">Urutan ini memperbarui UI secara instan tanpa menunggu penyimpanan selesai, tetapi berisiko UI berubah meskipun setBool gagal. Setelah aplikasi dibuka kembali, nilai dapat kembali ke nilai lama sehingga tampilan dan data penyimpanan tidak sinkron.</div></div>
+                <div class="analysis-box"><div class="analysis-question">3. Dampak menambah kolom note tanpa menaikkan _version</div><div class="analysis-answer">Jika kolom note hanya ditambahkan pada onCreate tanpa menaikkan _version, perangkat dengan database lama tidak menjalankan onCreate maupun onUpgrade. Tabel favorit tidak memiliki kolom note dan penyimpanan catatan akan menimbulkan DatabaseException. Uninstall bukan solusi karena akan menghapus seluruh database dan data favorit pengguna.</div></div>
+                <div class="analysis-box"><div class="analysis-question">4. Keuntungan FavoriteProvider menerima kontrak FavoriteStore</div><div class="analysis-answer">Dengan kontrak abstrak FavoriteStore, FavoriteProvider tidak bergantung langsung pada SQLite asli. Pengujian dapat menyuntikkan MemoryFavoriteStore, sehingga widget test berjalan cepat di komputer tanpa emulator atau database sungguhan dan selalu dimulai dari kondisi data bersih.</div></div>
+                <div class="analysis-box"><div class="analysis-question">5. Fungsi aplikasi saat mode pesawat</div><div class="analysis-answer">Halaman Favorit dan Detail dari favorit tetap berfungsi karena data favorit, bahan, langkah, catatan, dan pengaturan tersimpan lokal. Fitur yang membutuhkan internet tidak berfungsi, seperti memuat daftar resep baru, pencarian, penambahan atau penghapusan ke API, serta mengunduh gambar baru yang belum ada di cache.</div></div>
+            </div>
+
+            <div class="portfolio-card">
+                <h4 class="text-accent fw-bold mb-4"><i class="bi bi-star"></i> Latihan</h4>
+                <div class="row justify-content-center">
+                    <div class="col-lg-8 step-container text-center"><h6 class="fw-bold text-light text-start">Latihan 1</h6><p class="text-light opacity-75 small text-start">Hasil penerapan penyimpanan pengaturan tambahan pada aplikasi.</p><img src="gambar/praktikum App Mobile 9/Latihan1.jpg" class="img-fluid img-screenshot" alt="Latihan 1"></div>
+                    <div class="col-lg-8 step-container text-center"><h6 class="fw-bold text-light text-start">Latihan 1b</h6><p class="text-light opacity-75 small text-start">Pengujian lanjutan perubahan pengaturan setelah aplikasi ditutup dan dibuka kembali.</p><img src="gambar/praktikum App Mobile 9/Latihan1b.jpg" class="img-fluid img-screenshot" alt="Latihan 1b"></div>
+                    <div class="col-lg-8 step-container text-center"><h6 class="fw-bold text-light text-start">Latihan 2</h6><p class="text-light opacity-75 small text-start">Implementasi fungsi penyimpanan dan pengelolaan data favorit tambahan.</p><img src="gambar/praktikum App Mobile 9/Latihan2.jpg" class="img-fluid img-screenshot" alt="Latihan 2"></div>
+                    <div class="col-lg-8 step-container text-center"><h6 class="fw-bold text-light text-start">Latihan 2b</h6><p class="text-light opacity-75 small text-start">Pengujian pembaruan atau penghapusan data favorit pada hasil latihan kedua.</p><img src="gambar/praktikum App Mobile 9/Latihan2b.jpg" class="img-fluid img-screenshot" alt="Latihan 2b"></div>
+                    <div class="col-lg-8 step-container text-center border-0"><h6 class="fw-bold text-light text-start">Latihan 3</h6><p class="text-light opacity-75 small text-start">Hasil akhir pengujian aplikasi dan penyimpanan lokal sebagai penyempurnaan Praktikum 9.</p><img src="gambar/praktikum App Mobile 9/Latihan3.jpg" class="img-fluid img-screenshot" alt="Latihan 3"></div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5 mb-3"><a href="portofolio.html" class="btn btn-outline-light mx-2"><i class="bi bi-arrow-left me-2"></i>Kembali ke Portofolio</a></div>
+        </div>
+    </section>
+
+    <footer class="text-white pt-5 pb-3 border-top glass-bg">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-md-6 mb-4 text-start"><h5 class="fw-bold" style="color:#B2C9AB;">DD</h5><p class="small text-white-50">Website portofolio Dede Bintang Gafendi, mahasiswa Informatika Universitas Andalas</p></div>
+                <div class="col-lg-6 col-md-6 mb-4 text-md-end text-start"><h5 class="fw-bold">Let's Connect</h5><div class="d-flex justify-content-md-end justify-content-start mt-2"><a href="https://www.instagram.com/dd2_augh/" target="_blank" class="text-white me-3 fs-4 text-decoration-none"><i class="bi bi-instagram"></i></a><a href="https://github.com/DD-Bin" target="_blank" class="text-white fs-4 text-decoration-none"><i class="bi bi-github"></i></a></div></div>
+            </div>
+            <div class="text-center pt-3 border-top border-secondary"><p class="small mb-0 text-white opacity-75">© 2025 Created with love by Dede Bintang Gafendi 💀</p></div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
