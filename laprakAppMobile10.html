@@ -1,115 +1,36 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Laporan Praktikum App Mobile 6</title>
+    <title>Laporan Praktikum App Mobile 10</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
     <style>
-        body {
-            background-color: #121212;
-            color: #e0e0e0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
-        .glass-bg {
-            background: rgba(255, 255, 255, 0.05);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-        }
-        .container-portofolio {
-            margin-top: 100px;
-        }
-        .portfolio-card {
-            background: rgba(255, 255, 255, 0.03) !important;
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.08) !important;
-            border-radius: 15px !important;
-            padding: 30px;
-            margin-bottom: 30px;
-        }
-        .text-accent {
-            color: #B2C9AB;
-        }
-        .img-screenshot {
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            border-radius: 8px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
-            margin-top: 10px;
-            max-width: 100%;
-            height: auto;
-        }
-        .step-container {
-            margin-bottom: 40px;
-            padding-bottom: 20px;
-            border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
-        }
-        .step-container:last-child {
-            border-bottom: none;
-            margin-bottom: 0;
-            padding-bottom: 0;
-        }
-        .btn-outline-light:hover .bi-github, 
-        .btn-outline-light:hover .bi-android2, 
-        .btn-outline-light:hover .bi-youtube {
-            color: #B2C9AB;
-            transition: color 0.3s ease;
-        }
-        /* Custom Table Styling for Dark Theme */
-        .table-custom {
-            color: #ffffff;
-            border-color: rgba(255, 255, 255, 0.1);
-        }
-        .table-custom thead th {
-            background-color: rgba(178, 201, 171, 0.1);
-            color: #B2C9AB;
-            border-bottom: 2px solid rgba(178, 201, 171, 0.3);
-        }
-        .table-custom tbody td {
-            background-color: transparent;
-            border-color: rgba(255, 255, 255, 0.1);
-            color: #ffffff;
-        }
-        /* Analysis Section Styling */
-        .analysis-box {
-            background-color: rgba(0, 0, 0, 0.2);
-            border-left: 4px solid #B2C9AB;
-            padding: 20px;
-            border-radius: 0 8px 8px 0;
-            margin-bottom: 20px;
-        }
-        .analysis-question {
-            font-size: 1.1rem;
-            color: #B2C9AB;
-            margin-bottom: 12px;
-            font-weight: 600;
-        }
-        .analysis-answer {
-            color: #e0e0e0;
-            font-size: 0.95rem;
-            line-height: 1.7;
-            opacity: 0.9;
-        }
-        .analysis-point {
-            margin-bottom: 15px;
-        }
-        .analysis-point strong {
-            color: #ffffff;
-        }
+        body { background-color:#121212; color:#e0e0e0; font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif; }
+        .glass-bg { background:rgba(255,255,255,.05); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid rgba(255,255,255,.1); }
+        .container-portofolio { margin-top:100px; }
+        .portfolio-card { background:rgba(255,255,255,.03)!important; backdrop-filter:blur(10px); border:1px solid rgba(255,255,255,.08)!important; border-radius:15px!important; padding:30px; margin-bottom:30px; }
+        .text-accent { color:#B2C9AB; }
+        .img-screenshot { border:1px solid rgba(255,255,255,.2); border-radius:8px; box-shadow:0 4px 15px rgba(0,0,0,.3); margin-top:10px; width:75%!important; max-width:680px; height:auto; }
+        .step-container { margin-bottom:40px; padding-bottom:20px; border-bottom:1px dashed rgba(255,255,255,.1); }
+        .step-container:last-child { border-bottom:none; margin-bottom:0; padding-bottom:0; }
+        .table-custom { color:#fff; border-color:rgba(255,255,255,.1); }
+        .table-custom thead th { background-color:rgba(178,201,171,.1); color:#B2C9AB; border-bottom:2px solid rgba(178,201,171,.3); }
+        .table-custom tbody td { background-color:transparent; border-color:rgba(255,255,255,.1); color:#fff; }
+        .analysis-box { background-color:rgba(0,0,0,.2); border-left:4px solid #B2C9AB; padding:20px; border-radius:0 8px 8px 0; margin-bottom:20px; }
+        .analysis-question { font-size:1.1rem; color:#B2C9AB; margin-bottom:12px; font-weight:600; }
+        .analysis-answer { color:#e0e0e0; font-size:.95rem; line-height:1.7; opacity:.9; }
+        .code-block { background-color:rgba(0,0,0,.35); border:1px solid rgba(255,255,255,.08); border-left:4px solid #B2C9AB; border-radius:0 8px 8px 0; padding:16px; color:#e0e0e0; font-size:.82rem; line-height:1.55; text-align:left; white-space:pre; overflow-x:auto; }
+        .code-block code { color:inherit; }
     </style>
 </head>
 <body>
-    
-    <!-- Navbar -->
     <nav class="navbar navbar-expand-lg fixed-top navbar-dark glass-bg">
         <div class="container">
-            <a class="navbar-brand fw-bold" href="#" style="color: #B2C9AB;">DD</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+            <a class="navbar-brand fw-bold" href="#" style="color:#B2C9AB;">DD</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
@@ -121,302 +42,216 @@
         </div>
     </nav>
 
-    <!-- Content Laporan -->
     <section class="portofolio-section py-5 container-portofolio">
         <div class="container">
             <div class="mb-4 text-center">
-                <h1 class="text-light fw-semibold">Praktikum App Mobile 6</h1>
-                <p class="text-accent">State Management: setState() dan Provider</p>
+                <h1 class="text-light fw-semibold">Praktikum App Mobile 10</h1>
+                <p class="text-accent">Animasi, Firebase Authentication, dan APK Rilis pada ResepKu</p>
             </div>
-
-            <!-- Tautan Penting -->
             <div class="d-flex justify-content-center flex-wrap gap-3 mb-5">
-                <a href="https://drive.google.com/drive/u/0/folders/12y5IRRdZhvKM7YEORoSUF5mXyYPE_ASO" target="_blank" class="btn btn-outline-light">
-                    <i class="bi bi-android2 me-2"></i> Download APK
-                </a>
-                <a href="https://youtu.be/4MBWBH2giLM" target="_blank" class="btn btn-outline-light">
-                    <i class="bi bi-youtube me-2"></i> Tonton Video
-                </a>
-                <a href="https://github.com/DD-Bin/PrakAppMob_B_2411533010/tree/main/lib/praktikum5" target="_blank" class="btn btn-outline-light">
-                    <i class="bi bi-github me-2"></i> Repositori GitHub
-                </a>
+                <a href="https://github.com/DD-Bin/2411533010_KelasB_AppMob_ResepKu/tree/praktikum-10" target="_blank" class="btn btn-outline-light"><i class="bi bi-github me-2"></i>Repositori GitHub</a>
+                <a href="https://drive.google.com/file/d/1DzOWL2wA1XpsvTWSBGwZydpIqRVL6Pui/view?usp=sharing" target="_blank" class="btn btn-outline-light"><i class="bi bi-android2 me-2"></i>Unduh APK Rilis</a>
             </div>
 
-            <!-- Bagian 1: Checkpoint 1 -->
             <div class="portfolio-card">
-                <h4 class="text-accent fw-bold mb-4"><i class="bi bi-check2-square"></i> Checkpoint 1: Halaman Detail dan Fitur Porsi</h4>
-                
+                <h4 class="text-accent fw-bold mb-4"><i class="bi bi-list-check"></i> Langkah Praktikum</h4>
                 <div class="row justify-content-center">
-                    <div class="col-lg-8 step-container text-center">
-                        <h6 class="fw-bold text-light text-start">Perhitungan Porsi Dinamis (State Lokal)</h6>
-                        <p class="text-light opacity-75 small text-start">Menampilkan halaman detail resep 'Classic Margherita Pizza' yang diimplementasikan menggunakan StatefulWidget. Saat jumlah porsi dinaikkan menjadi 6 menggunakan setState(), total kalori berhasil dihitung secara dinamis menjadi 1800 kkal. Footer identitas juga telah tampil dengan benar di bagian bawah layar.</p>
-                        <img src="gambar/praktikum App Mobile 6/Checkpoint1.png" class="img-fluid img-screenshot w-100" alt="Halaman Detail dan Perhitungan Kalori">
-                    </div>
+                    <div class="col-lg-8 step-container text-center"><h6 class="fw-bold text-light text-start">Checkpoint 1</h6><p class="text-light opacity-75 small text-start">Hero animation saat sedang &ldquo;terbang&rdquo; dari tampilan grid ke halaman detail (diperlambat dengan <code>timeDilation</code>). Foto resep memakai tag <code>RecipeHero.tagFor(recipe.id)</code> yang sama di list, grid, dan detail, sehingga foto berpindah mulus antarhalaman.</p><img src="gambar/praktikum App Mobile 10/Checkpoint1.jpg" class="img-fluid img-screenshot" alt="Checkpoint 1"></div>
+                    <div class="col-lg-8 step-container text-center"><h6 class="fw-bold text-light text-start">Checkpoint 2</h6><p class="text-light opacity-75 small text-start">Halaman Masuk dengan Firebase Authentication (email/password). Login dengan password salah menampilkan pesan &ldquo;Email atau password salah.&rdquo; hasil pemetaan kode <code>invalid-credential</code>.</p><img src="gambar/praktikum App Mobile 10/Checkpoint2.jpg" class="img-fluid img-screenshot" alt="Checkpoint 2"></div>
+                    <div class="col-lg-8 step-container text-center"><h6 class="fw-bold text-light text-start">Checkpoint 2b</h6><p class="text-light opacity-75 small text-start">Halaman Pengaturan menampilkan email akun yang sedang masuk dan tombol Keluar. Logout menutup semua halaman dengan <code>popUntil</code>, lalu AuthGate menampilkan LoginPage.</p><img src="gambar/praktikum App Mobile 10/Checkpoint2b.jpg" class="img-fluid img-screenshot" alt="Checkpoint 2b"></div>
+                    <div class="col-lg-8 step-container text-center"><h6 class="fw-bold text-light text-start">Checkpoint 2c</h6><p class="text-light opacity-75 small text-start">Firebase Console &rarr; Authentication &rarr; Users menampilkan akun yang didaftarkan dari aplikasi dengan provider Email/Password.</p><img src="gambar/praktikum App Mobile 10/Checkpoint2c.png" class="img-fluid img-screenshot" alt="Checkpoint 2c"></div>
+                    <div class="col-lg-8 step-container text-center border-0"><h6 class="fw-bold text-light text-start">Checkpoint 3</h6><p class="text-light opacity-75 small text-start">APK rilis versi 1.0.0 terpasang di HP dengan ikon dan nama ResepKu dari <code>flutter_launcher_icons</code> dan <code>android:label</code>.</p><img src="gambar/praktikum App Mobile 10/Checkpoint3.jpg" class="img-fluid img-screenshot" alt="Checkpoint 3"></div>
                 </div>
+            </div>
 
+            <div class="portfolio-card">
+                <h4 class="text-accent fw-bold mb-4"><i class="bi bi-terminal"></i> Output flutter analyze dan flutter test</h4>
                 <div class="row justify-content-center">
-                    <div class="col-lg-8 step-container text-center">
-                        <h6 class="fw-bold text-light text-start">Validasi Tombol Pengurangan Porsi</h6>
-                        <p class="text-light opacity-75 small text-start">Menunjukkan bahwa tombol kurang (-) menjadi tidak aktif (berwarna abu-abu) ketika jumlah porsi berada di angka 1, mencegah porsi bernilai nol atau negatif yang tidak logis dalam aplikasi resep masakan.</p>
-                        <img src="gambar/praktikum App Mobile 6/Checkpoint1b.png" class="img-fluid img-screenshot w-75" alt="Tombol Kurang Nonaktif">
+                    <div class="col-lg-10 step-container text-center">
+                        <h6 class="fw-bold text-light text-start">flutter analyze</h6>
+                        <p class="text-light opacity-75 small text-start">Tidak ada error. Info yang muncul hanya penanda deprecated <code>package:flutter/material.dart</code> dari versi Flutter yang dipakai, bukan kesalahan kode.</p>
+                        <img src="gambar/praktikum App Mobile 10/Analyze.png" class="img-fluid img-screenshot" alt="Output flutter analyze">
                     </div>
-                </div>
-
-                <div class="row justify-content-center">
-                    <div class="col-lg-8 step-container text-center border-0">
-                        <h6 class="fw-bold text-light text-start">Logika Penonaktifan Tombol (Ternary Operator)</h6>
-                        <p class="text-light opacity-75 small text-start">Potongan kode dari IconButton.filledTonal yang bertanggung jawab atas penonaktifan tombol kurang. Logikanya menggunakan ternary operator <code>onPressed: _servings > 1 ? _removeServing : null</code>. Jika _servings bernilai 1 atau kurang, fungsi diisi dengan null sehingga tombol otomatis dinonaktifkan oleh Flutter.</p>
-                        <img src="gambar/praktikum App Mobile 6/Checkpoint1c.png" class="img-fluid img-screenshot w-75" alt="Kode Logika Ternary Operator">
+                    <div class="col-lg-10 step-container text-center border-0">
+                        <h6 class="fw-bold text-light text-start">flutter test</h6>
+                        <p class="text-light opacity-75 small text-start">Seluruh 21 test lulus tanpa Firebase berkat FakeAuthService, termasuk test login berhasil, password salah, dan unit test pemetaan kode error.</p>
+                        <img src="gambar/praktikum App Mobile 10/Test.png" class="img-fluid img-screenshot" alt="Output flutter test">
                     </div>
                 </div>
             </div>
 
-            <!-- Bagian 2: Checkpoint 2 -->
             <div class="portfolio-card">
-                <h4 class="text-accent fw-bold mb-4"><i class="bi bi-globe"></i> Checkpoint 2: Implementasi State Global (Provider)</h4>
-                
-                <div class="row justify-content-center">
-                    <div class="col-lg-8 step-container text-center">
-                        <h6 class="fw-bold text-light text-start">Home Page & Badge Interaktif</h6>
-                        <p class="text-light opacity-75 small text-start">Tampilan halaman HomePage setelah implementasi ChangeNotifierProvider. Ikon hati (favorit) yang ditekan pada daftar resep akan secara reaktif memperbarui angka pada ikon keranjang (badge) di AppBar menjadi 2.</p>
-                        <img src="gambar/praktikum App Mobile 6/Checkpoint2.png" class="img-fluid img-screenshot w-100" alt="Home Page dan Badge">
-                    </div>
-                </div>
-
-                <div class="row justify-content-center">
-                    <div class="col-lg-8 step-container text-center">
-                        <h6 class="fw-bold text-light text-start">Status Favorit pada Halaman Detail</h6>
-                        <p class="text-light opacity-75 small text-start">Tampilan DetailPage dari resep yang difavoritkan. Berkat penggunaan <code>context.watch&lt;FavoriteProvider&gt;()</code>, halaman detail dapat mengetahui bahwa resep ini difavoritkan sehingga ikon hati di pojok kanan atas terisi penuh merah.</p>
-                        <img src="gambar/praktikum App Mobile 6/Checkpoint2b.png" class="img-fluid img-screenshot w-100" alt="Detail Page Favorit">
-                    </div>
-                </div>
-
-                <div class="row justify-content-center">
-                    <div class="col-lg-8 step-container text-center border-0">
-                        <h6 class="fw-bold text-light text-start">Daftar Halaman Favorit (Consumer)</h6>
-                        <p class="text-light opacity-75 small text-start">Tampilan FavoritePage yang menggunakan Consumer. Halaman ini berhasil merender daftar resep yang telah ditandai sebagai favorit secara terpusat dari memori global aplikasi.</p>
-                        <img src="gambar/praktikum App Mobile 6/Checkpoint2c.png" class="img-fluid img-screenshot w-100" alt="Daftar Halaman Favorit">
-                    </div>
-                </div>
-            </div>
-
-            <!-- Bagian 3: Latihan 1 -->
-            <div class="portfolio-card">
-                <h4 class="text-accent fw-bold mb-4"><i class="bi bi-moon-stars"></i> Latihan 1: Tema Gelap dan Terang</h4>
-                
-                <div class="row justify-content-center">
-                    <div class="col-lg-8 step-container text-center">
-                        <h6 class="fw-bold text-light text-start">Membangun Provider Tema Baru</h6>
-                        <p class="text-light opacity-75 small text-start">Pembuatan file <code>theme_provider.dart</code> yang mewarisi class ChangeNotifier. Kelas ini bertugas menyimpan status mode tampilan aplikasi (terang/gelap) yang secara default diinisialisasi sebagai ThemeMode.light.</p>
-                        <img src="gambar/praktikum App Mobile 6/CodeLatihan1.png" class="img-fluid img-screenshot w-75" alt="Theme Provider">
-                    </div>
-                </div>
-
-                <div class="row justify-content-center">
-                    <div class="col-lg-8 step-container text-center">
-                        <h6 class="fw-bold text-light text-start">Merancang UI Halaman Pengaturan</h6>
-                        <p class="text-light opacity-75 small text-start">Pembuatan antarmuka <code>settings_page.dart</code> menggunakan Stateless Widget. Di dalamnya disematkan komponen SwitchListTile yang mendengarkan (watch) status tema, serta memanggil fungsi pembalik tema (toggleTheme) apabila *switch* ditekan pengguna.</p>
-                        <img src="gambar/praktikum App Mobile 6/CodeLatihan1b.png" class="img-fluid img-screenshot w-75" alt="Halaman Pengaturan UI">
-                    </div>
-                </div>
-
-                <div class="row justify-content-center">
-                    <div class="col-lg-8 step-container text-center">
-                        <h6 class="fw-bold text-light text-start">Mendaftarkan Provider di Main</h6>
-                        <p class="text-light opacity-75 small text-start">Penyesuaian pada file <code>main.dart</code>. Provider tema yang telah dibuat kemudian diimpor dan didaftarkan ke dalam MultiProvider, lalu variabel themeMode milik MaterialApp diikat agar bereaksi dengan status dari ThemeProvider tersebut.</p>
-                        <img src="gambar/praktikum App Mobile 6/CodeLatihan1c.png" class="img-fluid img-screenshot w-75" alt="Registrasi Provider di Main">
-                    </div>
-                </div>
-
-                <div class="row justify-content-center">
-                    <div class="col-lg-8 step-container text-center">
-                        <h6 class="fw-bold text-light text-start">Kaitkan Halaman Pengaturan ke Navigasi</h6>
-                        <p class="text-light opacity-75 small text-start">Modifikasi pada <code>home_page.dart</code> untuk menyematkan ikon gerigi (Settings) pada sisi kanan AppBar, sehingga memberikan pengguna akses interaktif menuju layar kontrol mode gelap yang telah dibuat.</p>
-                        <img src="gambar/praktikum App Mobile 6/CodeLatihan1d.png" class="img-fluid img-screenshot w-75" alt="Tombol Pengaturan di Home">
-                    </div>
-                </div>
-
-                <div class="row justify-content-center">
-                    <div class="col-lg-8 step-container text-center">
-                        <h6 class="fw-bold text-light text-start">Hasil Ikon Pengaturan di AppBar</h6>
-                        <p class="text-light opacity-75 small text-start">Potret antarmuka HomePage yang kini menampilkan ikon pengaturan (Icons.settings) bersebelahan dengan ikon badge notifikasi favorit.</p>
-                        <img src="gambar/praktikum App Mobile 6/Latihan1.png" class="img-fluid img-screenshot w-100" alt="Ikon Pengaturan">
-                    </div>
-                </div>
-
-                <div class="row justify-content-center">
-                    <div class="col-lg-8 step-container text-center">
-                        <h6 class="fw-bold text-light text-start">Hasil Interaksi Halaman Pengaturan</h6>
-                        <p class="text-light opacity-75 small text-start">Tampilan fungsional halaman Pengaturan. Saat switch 'Mode Gelap' diaktifkan, state tema diperbarui melalui ThemeProvider menggunakan fungsi notifyListeners(), mengubah nuansa layar seketika.</p>
-                        <img src="gambar/praktikum App Mobile 6/Latihan1b.png" class="img-fluid img-screenshot w-100" alt="Halaman Pengaturan">
-                    </div>
-                </div>
-
-                <div class="row justify-content-center">
-                    <div class="col-lg-8 step-container text-center border-0">
-                        <h6 class="fw-bold text-light text-start">Implementasi Dark Mode Menyeluruh</h6>
-                        <p class="text-light opacity-75 small text-start">Tampilan keseluruhan aplikasi yang telah bereaksi secara dinamis. Daftar resep kini sepenuhnya dibalut dalam tema warna gelap (Dark Mode).</p>
-                        <img src="gambar/praktikum App Mobile 6/Latihan1c.png" class="img-fluid img-screenshot w-100" alt="Dark Mode">
-                    </div>
-                </div>
-            </div>
-
-            <!-- Bagian 4: Latihan 2 -->
-            <div class="portfolio-card">
-                <h4 class="text-accent fw-bold mb-4"><i class="bi bi-trash3"></i> Latihan 2: Menghapus Semua Favorit</h4>
-                
-                <div class="row justify-content-center">
-                    <div class="col-lg-8 step-container text-center">
-                        <h6 class="fw-bold text-light text-start">Pembuatan Logika Penghapusan Massal</h6>
-                        <p class="text-light opacity-75 small text-start">Modifikasi di dalam file <code>favorite_page.dart</code>. Widget IconButton tambahan dimasukkan ke area actions pada AppBar. Tombol ini diprogram untuk merender pop-up AlertDialog yang menampung instruksi 'read' menuju fungsi clear() milik FavoriteProvider.</p>
-                        <img src="gambar/praktikum App Mobile 6/CodeLatihan2.png" class="img-fluid img-screenshot w-75" alt="Logika Hapus Semua">
-                    </div>
-                </div>
-
-                <div class="row justify-content-center">
-                    <div class="col-lg-8 step-container text-center">
-                        <h6 class="fw-bold text-light text-start">Tombol Hapus Terpasang</h6>
-                        <p class="text-light opacity-75 small text-start">Penambahan ikon tempat sampah di sudut kanan AppBar halaman Favorit. Tombol ini memiliki pengaman logika untuk dinonaktifkan (disable) secara otomatis jika daftar favorit kosong (count == 0).</p>
-                        <img src="gambar/praktikum App Mobile 6/Latihan2.png" class="img-fluid img-screenshot w-100" alt="Tombol Hapus Semua Favorit">
-                    </div>
-                </div>
-
-                <div class="row justify-content-center">
-                    <div class="col-lg-8 step-container text-center border-0">
-                        <h6 class="fw-bold text-light text-start">Dialog Konfirmasi Penghapusan</h6>
-                        <p class="text-light opacity-75 small text-start">Munculnya dialog konfirmasi (AlertDialog) saat tombol hapus semua ditekan, bertugas memastikan pengguna tidak keliru sebelum daftar favorit dikosongkan secara bersih dari memori.</p>
-                        <img src="gambar/praktikum App Mobile 6/Latihan2b.png" class="img-fluid img-screenshot w-100" alt="Dialog Konfirmasi Hapus">
-                    </div>
-                </div>
-            </div>
-
-            <!-- Bagian 5: Tabel Pengujian -->
-            <div class="portfolio-card">
-                <h4 class="text-accent fw-bold mb-4"><i class="bi bi-table"></i> Langkah C.7 - Tabel Pengujian Aplikasi</h4>
+                <h4 class="text-accent fw-bold mb-4"><i class="bi bi-table"></i> D.4 Menguji APK Rilis</h4>
                 <div class="table-responsive">
-                    <table class="table table-custom table-bordered mt-3 mb-0">
-                        <thead>
-                            <tr>
-                                <th scope="col" class="text-center" width="5%">No</th>
-                                <th scope="col" width="40%">Skenario</th>
-                                <th scope="col" width="40%">Hasil yang diharapkan</th>
-                                <th scope="col" class="text-center" width="15%">Sesuai?</th>
-                            </tr>
-                        </thead>
+                    <table class="table table-custom table-bordered mb-0">
+                        <thead><tr><th class="text-center" width="5%">No</th><th width="32%">Skenario</th><th width="48%">Hasil yang Diharapkan</th><th class="text-center" width="15%">Sesuai?</th></tr></thead>
                         <tbody>
-                            <tr>
-                                <td class="text-center">1</td>
-                                <td>Tap ikon hati pada Margherita dan Alfredo di Home</td>
-                                <td>Ikon berwarna merah, badge menunjukkan angka 2</td>
-                                <td class="text-center fw-bold">Sesuai</td>
-                            </tr>
-                            <tr>
-                                <td class="text-center">2</td>
-                                <td>Buka detail Margherita</td>
-                                <td>Ikon hati di AppBar terisi</td>
-                                <td class="text-center fw-bold">Sesuai</td>
-                            </tr>
-                            <tr>
-                                <td class="text-center">3</td>
-                                <td>Di halaman detail, tap ikon hati, lalu kembali ke Home</td>
-                                <td>Ikon Margherita kosong, badge menunjukkan angka 1</td>
-                                <td class="text-center fw-bold">Sesuai</td>
-                            </tr>
-                            <tr>
-                                <td class="text-center">4</td>
-                                <td>Tap badge di AppBar</td>
-                                <td>Halaman Favorit hanya berisi Alfredo</td>
-                                <td class="text-center fw-bold">Sesuai</td>
-                            </tr>
-                            <tr>
-                                <td class="text-center">5</td>
-                                <td>Hapus Alfredo dari halaman Favorit, lalu kembali</td>
-                                <td>Muncul pesan "Belum ada resep favorit", badge hilang</td>
-                                <td class="text-center fw-bold">Sesuai</td>
-                            </tr>
-                            <tr>
-                                <td class="text-center">6</td>
-                                <td>Ubah porsi menjadi 2, kembali ke Home, lalu buka lagi resep yang sama</td>
-                                <td>Porsi kembali ke nilai awal, karena state lokal ikut dibuang ketika halaman ditutup</td>
-                                <td class="text-center fw-bold">Sesuai</td>
-                            </tr>
+                            <tr><td class="text-center">1</td><td>Buka aplikasi pertama kali</td><td>Halaman Masuk tampil</td><td class="text-center fw-bold">Sesuai</td></tr>
+                            <tr><td class="text-center">2</td><td>Daftar akun baru</td><td>HomePage tampil; akun muncul di Console</td><td class="text-center fw-bold">Sesuai</td></tr>
+                            <tr><td class="text-center">3</td><td>Tutup lalu buka lagi aplikasi</td><td>Langsung HomePage (sesi tersimpan)</td><td class="text-center fw-bold">Sesuai</td></tr>
+                            <tr><td class="text-center">4</td><td>Keluar dari halaman Pengaturan</td><td>Kembali ke halaman Masuk, tidak ada halaman lain di atasnya</td><td class="text-center fw-bold">Sesuai</td></tr>
+                            <tr><td class="text-center">5</td><td>Masuk dengan password salah</td><td>Pesan "Email atau password salah."</td><td class="text-center fw-bold">Sesuai</td></tr>
+                            <tr><td class="text-center">6</td><td>Ketuk resep di list dan grid</td><td>Foto beranimasi ke halaman detail</td><td class="text-center fw-bold">Sesuai</td></tr>
+                            <tr><td class="text-center">7</td><td>Mode pesawat, lalu buka aplikasi</td><td>Favorit tetap tampil; daftar resep menampilkan error dengan tombol Coba lagi</td><td class="text-center fw-bold">Sesuai</td></tr>
                         </tbody>
                     </table>
                 </div>
             </div>
 
-            <!-- Bagian 6: Pertanyaan Analisis -->
             <div class="portfolio-card">
                 <h4 class="text-accent fw-bold mb-4"><i class="bi bi-chat-right-text"></i> Pertanyaan Analisis</h4>
-                
-                <div class="analysis-box">
-                    <div class="analysis-question">1. Jawaban dari Tiga Pertanyaan Eksperimen Langkah B.2</div>
-                    <div class="analysis-answer">
-                        <div class="analysis-point">
-                            <strong>Apakah ikon hati berubah? Mengapa?</strong><br>
-                            Ya, ikon hati berubah saat ditekan karena nilai <code>isFavorite</code> disimpan sebagai state lokal menggunakan <code>setState()</code> di dalam <code>RecipeTileState</code>, yang memicu widget tersebut untuk merender ulang dirinya sendiri.
-                        </div>
-                        <div class="analysis-point">
-                            <strong>Apakah jumlah favorit dapat ditampilkan di AppBar HomePage?</strong><br>
-                            Tidak dapat dilakukan. Data <code>isFavorite</code> terisolasi di dalam class <code>RecipeTileState</code>. Karena HomePage berada di atas RecipeTile dalam hierarki widget tree, HomePage tidak bisa membaca state lokal milik child-nya.
-                        </div>
-                        <div class="analysis-point">
-                            <strong>Bagaimana halaman detail mengetahui resep tersebut favorit?</strong><br>
-                            Halaman detail tidak dapat mengetahui status favorit tersebut (ikon hatinya akan mereset menjadi kosong). Hal ini karena state lokal <code>isFavorite</code> hanya hidup di dalam RecipeTile, sehingga ketika DetailPage dibuka sebagai rute baru yang terpisah, ia tidak memiliki akses ke state milik tile tersebut.
-                        </div>
-                    </div>
-                </div>
-
-                <div class="analysis-box">
-                    <div class="analysis-question">2. Mengapa jumlah porsi tetap menggunakan setState() dan tidak dimasukkan ke Provider?</div>
-                    <div class="analysis-answer">
-                        Karena jumlah porsi sifatnya cuma numpang lewat (ephemeral state). Analoginya seperti sedang mencoba zoom gambar di galeri HP. Saat ditekan tombol back lalu membuka gambar itu lagi, ukurannya pasti kembali normal. Sama halnya dengan jumlah porsi, hal itu memang sengaja membiarkan data itu di-reset dan hancur dari memori saat halaman ditutup karena widget lain sama sekali tidak peduli dengan hitungan porsi tersebut. Memasukkannya ke Provider justru akan membuat sistem repot mengurus data yang sebentar lagi dibuang.
-                    </div>
-                </div>
-
-                <div class="analysis-box">
-                    <div class="analysis-question">3. Memindahkan ChangeNotifierProvider ke dalam HomePage</div>
-                    <div class="analysis-answer">
-                        Jika <code>ChangeNotifierProvider</code> dipindahkan hanya membungkus HomePage, maka ketika halaman Favorit atau Detail dibuka, aplikasi akan crash dan memunculkan error <code>ProviderNotFoundException</code>. Penyebabnya, perpindahan halaman (<code>Navigator.push</code>) menempatkan FavoritePage dan DetailPage sejajar atau di tempat yang berbeda pada struktur widget tree, sehingga mereka tidak lagi berada di bawah HomePage (bukan keturunan/child-nya). Oleh karena itu, provider tersebut tidak dapat ditemukan oleh halaman lain, dan harus diposisikan di atas <code>MaterialApp</code> agar cakupannya bersifat global untuk seluruh rute.
-                    </div>
-                </div>
-
+                <div class="analysis-box"><div class="analysis-question">1. Alasan tag Hero memakai id resep</div><div class="analysis-answer">Hero menghubungkan dua widget di halaman berbeda yang memiliki tag sama, sehingga tag harus unik untuk setiap resep dan sama untuk resep yang sama di daftar, grid, dan detail. Id resep memenuhi kedua syarat itu, dan pembuatannya dipusatkan di <code>RecipeHero.tagFor</code> agar tidak pernah berbeda. Jika semua foto memakai tag yang sama, satu halaman berisi banyak Hero dengan tag kembar. Flutter tidak dapat menentukan foto mana yang harus terbang dan menghentikan transisi dengan error <em>There are multiple heroes that share the same tag within a subtree</em>.</div></div>
+                <div class="analysis-box"><div class="analysis-question">2. Stream AuthGate disimpan di initState</div><div class="analysis-answer">Alasannya sama dengan aturan Future pada FutureBuilder di Pertemuan 11. <code>build()</code> dapat dipanggil berkali-kali, misalnya saat tema berubah atau keyboard muncul. Jika <code>authStateChanges()</code> dipanggil di dalam <code>build()</code>, setiap rebuild membuat Stream baru. StreamBuilder lalu berlangganan ulang, kembali ke <code>ConnectionState.waiting</code>, dan menampilkan indikator loading sekejap. Dengan menyimpannya di <code>initState</code>, Stream dibuat sekali dan StreamBuilder tetap mendengarkan Stream yang sama selama AuthGate hidup.</div></div>
+                <div class="analysis-box"><div class="analysis-question">3. invalid-credential untuk email tidak terdaftar maupun password salah</div><div class="analysis-answer">Jika pesan error membedakan "email tidak terdaftar" dan "password salah", penyerang dapat mencoba banyak alamat email untuk mengetahui email mana yang memiliki akun (<em>user enumeration</em>). Daftar email itu kemudian dipakai untuk menebak password atau mengirim phishing yang lebih meyakinkan. Dengan satu kode <code>invalid-credential</code>, aplikasi hanya menampilkan "Email atau password salah." sehingga tidak ada informasi akun yang bocor. Prinsip yang sama dipakai pada SnackBar lupa password: "Jika email terdaftar, tautan reset sudah dikirim."</div></div>
+                <div class="analysis-box"><div class="analysis-question">4. flutter run normal, tetapi APK rilis tanpa izin INTERNET gagal memuat data</div><div class="analysis-answer"><code>flutter run</code> membangun versi debug. Manifest debug (<code>src/debug/AndroidManifest.xml</code>) sudah berisi izin INTERNET karena dibutuhkan untuk hot reload dan debugging, lalu digabungkan dengan manifest utama. Build rilis hanya memakai manifest utama (<code>src/main/AndroidManifest.xml</code>). Tanpa baris <code>uses-permission android.permission.INTERNET</code> di sana, Android memblokir semua koneksi jaringan. Akibatnya, permintaan ke dummyjson.com dan Firebase gagal dan aplikasi menampilkan "Tidak ada koneksi internet".</div></div>
+                <div class="analysis-box"><div class="analysis-question">5. Favorit di SQLite saat dua akun bergantian login</div><div class="analysis-answer">Database SQLite <code>resepku.db</code> milik HP, bukan milik akun, dan tabel favorites tidak memiliki kolom pemilik. Jika akun A menyimpan favorit lalu keluar dan akun B masuk, akun B melihat dan dapat mengubah favorit akun A. Sebaliknya, favorit akun A tidak ikut pindah jika ia login di HP lain. Cloud Firestore mengatasinya dengan menyimpan favorit di server pada path <code>users/{uid}/favorites/{recipeId}</code>. Setiap akun memiliki koleksi sendiri berdasarkan uid, Security Rules memastikan user hanya dapat membaca dan menulis datanya sendiri, dan favorit mengikuti akun di perangkat mana pun.</div></div>
             </div>
 
-            <div class="text-center mt-5 mb-3">
-                <a href="portofolio.html" class="btn btn-outline-light mx-2">
-                    <i class="bi bi-arrow-left me-2"></i> Kembali ke Portofolio
-                </a>
+            <div class="portfolio-card">
+                <h4 class="text-accent fw-bold mb-4"><i class="bi bi-star"></i> Latihan</h4>
+                <div class="row justify-content-center">
+                    <div class="col-lg-10 step-container">
+                        <h6 class="fw-bold text-light text-start">Latihan 1 &mdash; Lupa password (kode)</h6>
+                        <p class="text-light opacity-75 small text-start">Method <code>sendPasswordReset</code> ditambahkan pada kontrak AuthService, FirebaseAuthService, dan FakeAuthService. Tombol &ldquo;Lupa password?&rdquo; hanya tampil pada mode masuk, dan ScaffoldMessenger diambil sebelum <code>await</code>.</p>
+                <p class="text-light opacity-75 small text-start mb-1 mt-3"><code>lib/services/auth_service.dart</code></p>
+                <pre class="code-block"><code>abstract interface class AuthService {
+  // ... authStateChanges, currentEmail, signIn, register, signOut
+  /// Mengirim email berisi tautan untuk mengganti password (Latihan 1).
+  Future&lt;void&gt; sendPasswordReset(String email);
+}
+
+// FirebaseAuthService
+@override
+Future&lt;void&gt; sendPasswordReset(String email) async {
+  try {
+    await _auth.sendPasswordResetEmail(email: email);
+  } on FirebaseAuthException catch (e) {
+    throw AuthException(messageFor(e.code));
+  }
+}</code></pre>
+                <p class="text-light opacity-75 small text-start mb-1 mt-3"><code>test/fakes.dart (FakeAuthService)</code></p>
+                <pre class="code-block"><code>@override
+Future&lt;void&gt; sendPasswordReset(String email) async {} // Latihan 1</code></pre>
+                <p class="text-light opacity-75 small text-start mb-1 mt-3"><code>lib/pages/login_page.dart</code></p>
+                <pre class="code-block"><code>Future&lt;void&gt; _resetPassword() async {
+  final emailError = _validateEmail(_emailController.text);
+  if (emailError != null) {
+    setState(() =&gt; _error = emailError);
+    return;
+  }
+  final auth = context.read&lt;AuthService&gt;();
+  final messenger = ScaffoldMessenger.of(context); // diambil sebelum await
+  setState(() {
+    _loading = true;
+    _error = null;
+  });
+  try {
+    await auth.sendPasswordReset(_emailController.text.trim());
+    messenger.showSnackBar(
+      const SnackBar(
+        content: Text(&#x27;Jika email terdaftar, tautan reset sudah dikirim.&#x27;),
+      ),
+    );
+  } on AuthException catch (e) {
+    if (mounted) setState(() =&gt; _error = e.message);
+  } finally {
+    if (mounted) setState(() =&gt; _loading = false);
+  }
+}
+
+// Di dalam Column, setelah TextFormField password:
+if (!_isRegister)
+  Align(
+    alignment: Alignment.centerRight,
+    child: TextButton(
+      onPressed: _loading ? null : _resetPassword,
+      child: const Text(&#x27;Lupa password?&#x27;),
+    ),
+  ),</code></pre>
+                    </div>
+                    <div class="col-lg-8 step-container text-center"><h6 class="fw-bold text-light text-start">Latihan 1</h6><p class="text-light opacity-75 small text-start">Tombol &ldquo;Lupa password?&rdquo; memeriksa format email dengan <code>_validateEmail</code>, lalu menampilkan SnackBar &ldquo;Jika email terdaftar, tautan reset sudah dikirim.&rdquo;</p><img src="gambar/praktikum App Mobile 10/Latihan1.jpg" class="img-fluid img-screenshot" alt="Latihan 1"></div>
+                    <div class="col-lg-8 step-container text-center"><h6 class="fw-bold text-light text-start">Latihan 1b</h6><p class="text-light opacity-75 small text-start">Email reset password dari Firebase berhasil diterima. Tautan reset sengaja disamarkan karena dapat dipakai untuk mengganti password akun.</p><img src="gambar/praktikum App Mobile 10/Latihan1b.jpg" class="img-fluid img-screenshot" alt="Latihan 1b"></div>
+                    <div class="col-lg-10 step-container">
+                        <h6 class="fw-bold text-light text-start">Latihan 2 &mdash; Ketuk dua kali untuk favorit (kode)</h6>
+                        <p class="text-light opacity-75 small text-start">DetailPage memakai <code>SingleTickerProviderStateMixin</code>, AnimationController 700 ms, dan Tween 0 &rarr; 1,2 dengan <code>Curves.elasticOut</code>. Foto dibungkus GestureDetector dan Stack, dan ketuk dua kali hanya menambahkan favorit.</p>
+                <p class="text-light opacity-75 small text-start mb-1 mt-3"><code>lib/pages/detail_page.dart (State dan animasi)</code></p>
+                <pre class="code-block"><code>class DetailPageState extends State&lt;DetailPage&gt;
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _heartController;
+  late final Animation&lt;double&gt; _heartScale;
+
+  @override
+  void initState() {
+    super.initState();
+    _heartController = AnimationController(
+      vsync: this,
+      duration: const Duration(milliseconds: 700),
+      reverseDuration: const Duration(milliseconds: 200),
+    );
+    _heartScale = Tween&lt;double&gt;(begin: 0, end: 1.2).animate(
+      CurvedAnimation(
+        parent: _heartController,
+        curve: Curves.elasticOut,
+        reverseCurve: Curves.easeIn,
+      ),
+    );
+    // Setelah selesai membesar, hati mengecil lagi sampai hilang
+    _heartController.addStatusListener((status) {
+      if (status == AnimationStatus.completed) _heartController.reverse();
+    });
+  }
+
+  @override
+  void dispose() {
+    _heartController.dispose();
+    super.dispose();
+  }
+
+  // Ketuk dua kali hanya MENAMBAH favorit, tidak pernah menghapusnya
+  void _onDoubleTapPhoto() {
+    final favorites = context.read&lt;FavoriteProvider&gt;();
+    if (!favorites.isFavorite(widget.recipe)) {
+      favorites.toggle(widget.recipe);
+    }
+    _heartController.forward(from: 0);
+  }</code></pre>
+                <p class="text-light opacity-75 small text-start mb-1 mt-3"><code>lib/pages/detail_page.dart (FlexibleSpaceBar)</code></p>
+                <pre class="code-block"><code>background: GestureDetector(
+  onDoubleTap: _onDoubleTapPhoto,
+  child: Stack(
+    fit: StackFit.expand,
+    children: [
+      RecipeHero(
+        recipeId: recipe.id,
+        child: CachedNetworkImage(/* imageUrl, fit, placeholder, errorWidget */),
+      ),
+      Center(
+        child: ScaleTransition(
+          scale: _heartScale,
+          child: const Icon(Icons.favorite, size: 96, color: Colors.white),
+        ),
+      ),
+    ],
+  ),
+),</code></pre>
+                    </div>
+                    <div class="col-lg-8 step-container text-center border-0"><h6 class="fw-bold text-light text-start">Latihan 2</h6><p class="text-light opacity-75 small text-start">Foto resep diketuk dua kali: hati putih besar &ldquo;meletup&rdquo; di tengah foto, dan ikon hati di AppBar menjadi penuh karena resep ditambahkan ke favorit.</p><img src="gambar/praktikum App Mobile 10/Latihan2.jpg" class="img-fluid img-screenshot" alt="Latihan 2"></div>
+                </div>
             </div>
+
+            <div class="text-center mt-5 mb-3"><a href="portofolio.html" class="btn btn-outline-light mx-2"><i class="bi bi-arrow-left me-2"></i>Kembali ke Portofolio</a></div>
         </div>
     </section>
 
-    <!-- Footer -->
     <footer class="text-white pt-5 pb-3 border-top glass-bg">
         <div class="container">
-            <div class="row">    
-                <div class="col-lg-6 col-md-6 mb-4 text-start">
-                    <h5 class="fw-bold" style="color: #B2C9AB;">DD</h5>
-                    <p class="small text-white-50">Website portofolio Dede Bintang Gafendi, mahasiswa Informatika Universitas Andalas</p>
-                </div>            
-                <div class="col-lg-6 col-md-6 mb-4 text-md-end text-start">
-                    <h5 class="fw-bold">Let's Connect</h5>
-                    <div class="d-flex justify-content-md-end justify-content-start mt-2">
-                        <a href="https://www.instagram.com/dd2_augh/" target="_blank" class="text-white me-3 fs-4 text-decoration-none">
-                            <i class="bi bi-instagram"></i>
-                        </a>
-                        <a href="https://github.com/DD-Bin" target="_blank" class="text-white fs-4 text-decoration-none">
-                            <i class="bi bi-github"></i>
-                        </a>
-                    </div>
-                </div>       
-            </div>    
-            <div class="text-center pt-3 border-top border-secondary">
-                <p class="small mb-0 text-white opacity-75">© 2025 Created with love by Dede Bintang Gafendi 💀</p>
+            <div class="row">
+                <div class="col-lg-6 col-md-6 mb-4 text-start"><h5 class="fw-bold" style="color:#B2C9AB;">DD</h5><p class="small text-white-50">Website portofolio Dede Bintang Gafendi, mahasiswa Informatika Universitas Andalas</p></div>
+                <div class="col-lg-6 col-md-6 mb-4 text-md-end text-start"><h5 class="fw-bold">Let's Connect</h5><div class="d-flex justify-content-md-end justify-content-start mt-2"><a href="https://www.instagram.com/dd2_augh/" target="_blank" class="text-white me-3 fs-4 text-decoration-none"><i class="bi bi-instagram"></i></a><a href="https://github.com/DD-Bin" target="_blank" class="text-white fs-4 text-decoration-none"><i class="bi bi-github"></i></a></div></div>
             </div>
+            <div class="text-center pt-3 border-top border-secondary"><p class="small mb-0 text-white opacity-75">© 2025 Created with love by Dede Bintang Gafendi 💀</p></div>
         </div>
     </footer>
-
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
